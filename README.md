@@ -1,64 +1,40 @@
-# Pxander · Portfolio
+# Pxander · Cyber Pixel Portfolio
 
-蒋沪昇 (Pxander) 个人作品集首页。暗色、高端、克制，使用 React + Vite 搭建。
+蒋沪昇的个人网站，机械数控 × AI × 摄影。黑底荧光绿与紫色、像素字体和动态城市主视觉。
 
-## 技术栈
-- React 19 + Vite 6
-- 4 个 React Bits 效果组件（SVG/Canvas/WebGL 各一）
-  - `ShapeWaves` —— Hero 全屏背景，用 "Pxander" 文字切割波纹（WebGPU + vgpu）
-  - `GlassSurface` —— 顶部导航栏毛玻璃变形（SVG filter）
-  - `ElasticMesh` —— Featured Shot 板块的星空图 3D 网格变形（WebGL + ogl）
-  - `ParticleText` —— Contact 收尾大字 `LET'S BUILD SOMETHING` 粒子聚拢（Canvas 2D）
-  - `ChromaGrid` —— Toolbox 工具栈 6 张卡片的光标聚光灯（GSAP + DOM）
-- GSAP 用于 ChromaGrid 的阻尼动画
-- 纯手写 CSS（无 UI 库）
+## 本地开发
 
-## 启动
-
-```bash
-npm install
-npm run dev          # 开发，http://localhost:5173
-npm run build        # 生产构建 → dist/
-npm run preview      # 预览生产构建
+```sh
+npm ci
+npm run dev
+npm run build
+npm run preview
 ```
 
-> Node 20+ 需要。已在 Node v24.19.0 / npm 9+ 测试。
+GitHub Pages 基础路径：`/jhs-website/`，推送 main 后通过现有 Actions 工作流部署。
+正式网址：https://0811-git.github.io/jhs-website/
 
-## 页面结构
+## React Bits 特效
 
-```
-/                       Hero           ← ShapeWaves 背景 "Pxander"
-/#about                 About          ← 头像 + 简介 + 关键数据
-/#projects              Projects       ← 2 张大卡片（DeepSeek / 摄影）
-/#featured              Featured Shot  ← ElasticMesh 星空
-/#shots                 Selected Shots ← 9 张图 masonry 网格
-/#strengths             Strengths      ← 4 张能力卡片 2x2
-/#toolbox               Toolbox        ← ChromaGrid 6 张工具卡
-/#contact               Contact        ← ParticleText 收尾大字 + 邮箱
-```
+官方组件源码及许可证保存在 `src/components/reactbits/`：
 
-## 内容更新
+1. DecryptedText — 标题文字解码。
+2. GlitchText — PXANDER 鼠标悬停故障效果。
+3. AcidSquares — 城市背后的 WebGL 动态方格。
+4. ClickSpark — 首屏点击火花。
+5. AnimatedContent — 滚动进入时的内容动画。
+6. PixelCard — 工具与能力模块的像素交互。
 
-所有结构化数据在 `src/data/profile.js`：
-- `profile` —— 个人信息、技能、能力卡片
-- `projects` —— 精选项目（Card A 是 DeepSeek 小组件，待替换 mockup）
-- `shots` —— Selected Shots 9 张图，按顺序排列
-- `navLinks` —— 导航锚点
+另有原创 SVG 像素城市、无人机、窗灯和信号流动动画。
+导航右侧 FX 可关闭动效，偏好保存到本地；初次访问遵循系统的减少动态效果设置。关闭动效后不挂载 Canvas/WebGL 特效，项目和摄影交互仍然可用。
 
-照片资源在 `public/photos/`：
-- `avatar.jpg` —— 头像
-- `shot-*.jpg` —— 摄影作品
+## 内容与交互
 
-## 已知 TODO（后续轮次迭代）
+- 真实个人资料、两个项目、九张照片来自 `src/data/profile.js`。
+- 项目卡片打开详情；照片打开原图灯箱，可用左右箭头切换、Esc 退出。
+- 固定导航、手机菜单、邮件链接、邮箱复制、GitHub 链接。
+- `public/photos/` 保存照片；`public/fonts/` 保存 Silkscreen 像素字体及 OFL 许可证。
 
-- [ ] 把 Projects Card A 的 DeepSeek widget mockup 换成真实截图
-- [ ] 给 ChromaGrid 工具卡片用真实工具 logo 替换 ui-avatars 占位图
-- [ ] Hero 文案 / 字体 / 颜色进一步调优
-- [ ] Mobile 适配细化（< 880px 当前是简化布局）
-- [ ] 添加 LoadingScreen 或 Hero 入场过渡
+## 浏览器验证
 
-## 浏览器要求
-
-- **Chrome / Edge 113+** 或 **Safari 18+** —— ShapeWaves 依赖 WebGPU
-- Firefox 上 ShapeWaves 自动 fallback 到纯黑底（onError 钩子）
-- ElasticMesh 用 WebGL1，主流浏览器都支持
+启动预览后运行 `npm run test:portfolio`。支持 `QA_URL` 指定生产地址。测试覆盖手机导航、项目弹窗、键盘摄影切换、动效偏好持久化及 320/390/768/1440px 布局。Windows 使用系统 Edge；其他平台需安装 Playwright Chromium。
