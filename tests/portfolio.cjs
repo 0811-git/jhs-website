@@ -9,6 +9,11 @@ const assert = require("node:assert/strict");
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));
   await page.goto(process.env.QA_URL || "http://localhost:5173/jhs-website/");
+  assert.equal(
+    await page.getByRole("heading", { name: /NEXT IDEA\?/ }).count(),
+    1,
+    "animated heading must remain accessible",
+  );
   await page.getByRole("button", { name: "打开导航" }).click();
   await page
     .getByRole("navigation")

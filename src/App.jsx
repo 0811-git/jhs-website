@@ -36,15 +36,20 @@ function Reveal({ children, className = "", delay = 0 }) {
 function Decode({ text, className = "" }) {
   const motion = useContext(MotionContext);
   return motion ? (
-    <DecryptedText
-      text={text}
-      animateOn="view"
-      speed={35}
-      maxIterations={12}
-      className={className}
-      encryptedClassName="cipher"
-      parentClassName="decoded"
-    />
+    <span className="decode-wrapper">
+      <span className="sr-only">{text}</span>
+      <span aria-hidden="true">
+        <DecryptedText
+          text={text}
+          animateOn="view"
+          speed={35}
+          maxIterations={12}
+          className={className}
+          encryptedClassName="cipher"
+          parentClassName="decoded"
+        />
+      </span>
+    </span>
   ) : (
     <span className={className}>{text}</span>
   );
@@ -542,7 +547,7 @@ function Contact() {
         <h2 className="contact-title">
           <Decode text="NEXT IDEA?" />
           <br />
-          <span>一起，把它做出来。</span>
+          <span className="contact-subtitle">一起，把它做出来。</span>
         </h2>
         <p className="contact-copy">
           聊聊机械、AI、设计，或者一个还没成形的好想法。
