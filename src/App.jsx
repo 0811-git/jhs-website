@@ -369,7 +369,7 @@ function Projects({ onOpen }) {
     <section id="projects" className="section projects-section">
       <Reveal>
         <SectionHead no="02" code="SELECTED WORK / 2026" title="想法，正在运行">
-          从一个小工具，到一张照片。
+          从一个小工具，到一个聊天品牌。
           <br />
           每个作品都是一次动手探索。
         </SectionHead>
@@ -416,6 +416,62 @@ function Projects({ onOpen }) {
             </article>
           </Reveal>
         ))}
+        <Reveal className="jexa-project-wrap">
+          <a
+            className="jexa-project"
+            href="https://0811-git.github.io/jexa-website/"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="打开 jexa 网站"
+          >
+            <div className="jexa-project-copy">
+              <p className="eyebrow">PROJECT_03 / MOBILE CHAT CONCEPT</p>
+              <div className="jexa-brand">
+                <img src={`${base}jexa-icon.svg`} alt="" loading="lazy" />
+                <span>jexa.</span>
+                <span className="jexa-status">WEBSITE ONLINE</span>
+              </div>
+              <h3>一条消息，拉近距离。</h3>
+              <p>
+                我的手机聊天软件品牌与官网设计。
+                <br />
+                用更简单的界面，让对话自然发生。
+              </p>
+              <span className="jexa-project-cta">
+                打开 jexa 网站 <span>↗</span>
+              </span>
+            </div>
+            <div className="jexa-mini-scene" aria-hidden="true">
+              <span className="jexa-float-label">HELLO, CONNECTION.</span>
+              <div className="jexa-mini-phone">
+                <div className="jexa-island" />
+                <div className="jexa-phone-top">
+                  <span>9:41</span>
+                  <span>▰ ▰</span>
+                </div>
+                <div className="jexa-phone-header">
+                  <span>‹</span>
+                  <img src={`${base}jexa-icon.svg`} alt="" loading="lazy" />
+                  <span>
+                    好想法俱乐部<small>让沟通回归自然</small>
+                  </span>
+                </div>
+                <div className="jexa-chat">
+                  <small>今天 · 对话自然发生</small>
+                  <span>有个新想法，想和你聊聊 ✨</span>
+                  <span>好巧，我也正想找你！</span>
+                  <span>一起把它做出来？</span>
+                  <span>走，开始吧。↗</span>
+                </div>
+                <div className="jexa-phone-input">
+                  <span>＋</span>说点什么…<b>↑</b>
+                </div>
+                <div className="jexa-home-indicator" />
+              </div>
+              <span className="jexa-corner-mark">JEXA / CONNECTED</span>
+            </div>
+          </a>
+        </Reveal>
       </div>
     </section>
   );

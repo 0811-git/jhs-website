@@ -14,6 +14,12 @@ const assert = require("node:assert/strict");
     1,
     "animated heading must remain accessible",
   );
+  assert.equal(
+    await page
+      .getByRole("link", { name: "打开 jexa 网站", exact: true })
+      .getAttribute("href", { timeout: 2000 }),
+    "https://0811-git.github.io/jexa-website/",
+  );
   await page.getByRole("button", { name: "打开导航" }).click();
   await page
     .getByRole("navigation")

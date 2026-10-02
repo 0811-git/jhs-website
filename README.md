@@ -30,7 +30,7 @@ GitHub Pages 基础路径：`/jhs-website/`，推送 main 后通过现有 Action
 
 ## 内容与交互
 
-- 真实个人资料、两个项目、九张照片来自 `src/data/profile.js`。
+- 真实个人资料、两个详细项目、jexa 官网入口、九张照片来自 `src/data/profile.js`。
 - 项目卡片打开详情；照片打开原图灯箱，可用左右箭头切换、Esc 退出。
 - 固定导航、手机菜单、邮件链接、邮箱复制、GitHub 链接。
 - `public/photos/` 保存照片；`public/fonts/` 保存 Silkscreen 像素字体及 OFL 许可证。

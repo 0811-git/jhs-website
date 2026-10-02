@@ -1833,3 +1833,309 @@ html[data-motion="off"] *::after {
   white-space: nowrap;
   border: 0;
 }
+.jexa-project-wrap {
+  grid-column: 1/-1;
+  min-width: 0;
+}
+.jexa-project {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid #394c46;
+  background: #101912;
+  overflow: hidden;
+  min-height: 355px;
+  transition: border-color 0.3s;
+}
+.jexa-project:hover {
+  border-color: var(--green);
+}
+.jexa-project-copy {
+  padding: 42px 38px;
+  position: relative;
+  z-index: 1;
+}
+.jexa-project-copy > .eyebrow {
+  font-size: 9px;
+  color: #8ca97a;
+}
+.jexa-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 22px 0 20px;
+}
+.jexa-brand > img {
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+}
+.jexa-brand > span:first-of-type {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -1.5px;
+}
+.jexa-status {
+  margin-left: auto;
+  font: 8px var(--mono);
+  color: #99b78b;
+  letter-spacing: 0.5px;
+}
+.jexa-project-copy h3 {
+  font-size: 28px;
+  line-height: 1.5;
+  letter-spacing: -1px;
+}
+.jexa-project-copy > p:not(.eyebrow) {
+  font-size: 12px;
+  line-height: 1.9;
+  margin-top: 14px;
+  color: #9eae98;
+}
+.jexa-project-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 32px;
+  color: var(--green);
+  font-size: 12px;
+  margin-top: 25px;
+}
+.jexa-project-cta > span {
+  font-size: 23px;
+  transition: transform 0.2s;
+}
+.jexa-project:hover .jexa-project-cta > span {
+  transform: translate(3px, -3px);
+}
+.jexa-mini-scene {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  background:
+    radial-gradient(ellipse at 55% 80%, #2458ee30, transparent 70%),
+    linear-gradient(#111c18aa, #122018);
+  border-left: 1px solid #314a36;
+  background-size: auto;
+}
+.jexa-mini-phone {
+  width: 207px;
+  height: 351px;
+  background: #f4f7fd;
+  border: 6px solid #1e2f32;
+  outline: 1px solid #64806c;
+  border-radius: 29px;
+  position: relative;
+  margin-top: 37px;
+  transform: rotate(7deg);
+  box-shadow: 15px 15px 0 #0002;
+  color: #1b385e;
+  padding: 15px 12px 12px;
+  transition: transform 0.5s;
+}
+.jexa-project:hover .jexa-mini-phone {
+  transform: rotate(3deg) translateY(-8px);
+}
+.jexa-island {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 58px;
+  height: 13px;
+  background: #14232c;
+  border-radius: 9px;
+}
+.jexa-phone-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 8px;
+  font-weight: 600;
+  margin-bottom: 17px;
+}
+.jexa-phone-header {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #d6e0ef;
+}
+.jexa-phone-header > span:first-child {
+  font-size: 26px;
+  color: #2458ee;
+  line-height: 1;
+}
+.jexa-phone-header img {
+  width: 27px;
+  height: 27px;
+}
+.jexa-phone-header > span:last-child {
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.jexa-phone-header small {
+  display: block;
+  font-size: 6px;
+  font-weight: 400;
+  color: #7388a3;
+  margin-top: 3px;
+}
+.jexa-chat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  padding-top: 15px;
+}
+.jexa-chat > small {
+  align-self: center;
+  color: #91a0b2;
+  font-size: 6px;
+  margin-bottom: 4px;
+}
+.jexa-chat > span {
+  padding: 9px 8px;
+  border-radius: 10px 10px 10px 3px;
+  background: #e1e8f1;
+  font-size: 7px;
+  line-height: 1.7;
+  max-width: 94%;
+}
+.jexa-chat > span:nth-child(odd) {
+  align-self: flex-end;
+  background: #2458ee;
+  color: white;
+  border-radius: 10px 10px 3px 10px;
+}
+.jexa-phone-input {
+  margin-top: 22px;
+  border: 1px solid #d3dfef;
+  border-radius: 15px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 7px;
+  font-size: 7px;
+  color: #94a5bc;
+}
+.jexa-phone-input > span {
+  font-size: 15px;
+  color: #2458ee;
+}
+.jexa-phone-input > b {
+  margin-left: auto;
+  background: #2458ee;
+  color: white;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 10px;
+}
+.jexa-home-indicator {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 68px;
+  height: 3px;
+  background: #293a4e;
+  border-radius: 3px;
+}
+.jexa-float-label {
+  position: absolute;
+  top: 33px;
+  left: 25px;
+  color: #849d89;
+  font: 8px var(--mono);
+  writing-mode: vertical-rl;
+  letter-spacing: 1px;
+}
+.jexa-corner-mark {
+  position: absolute;
+  right: 18px;
+  bottom: 20px;
+  color: #8caea2;
+  font: 8px var(--mono);
+  writing-mode: vertical-rl;
+  letter-spacing: 1px;
+}
+@media (max-width: 850px) {
+  .jexa-project-copy {
+    padding: 30px 25px;
+  }
+  .jexa-project-copy h3 {
+    font-size: 24px;
+  }
+  .jexa-status {
+    display: none;
+  }
+  .jexa-float-label {
+    left: 15px;
+    font-size: 7px;
+  }
+  .jexa-corner-mark {
+    right: 12px;
+    font-size: 7px;
+  }
+  .jexa-mini-phone {
+    margin-top: 30px;
+  }
+  .jexa-project {
+    min-height: 340px;
+  }
+}
+@media (max-width: 650px) {
+  .jexa-project {
+    grid-template-columns: 1fr;
+  }
+  .jexa-project-copy {
+    padding: 27px 23px;
+  }
+  .jexa-brand {
+    margin: 20px 0 17px;
+  }
+  .jexa-brand > span:first-of-type {
+    font-size: 30px;
+  }
+  .jexa-project-copy h3 {
+    font-size: 24px;
+  }
+  .jexa-project-copy > p:not(.eyebrow) {
+    font-size: 11px;
+  }
+  .jexa-project-cta {
+    margin-top: 20px;
+  }
+  .jexa-mini-scene {
+    height: 303px;
+    border-left: 0;
+    border-top: 1px solid #314a36;
+  }
+  .jexa-mini-phone {
+    margin-top: 20px;
+    width: 193px;
+    height: 330px;
+  }
+  .jexa-chat {
+    gap: 12px;
+  }
+  .jexa-phone-input {
+    margin-top: 17px;
+  }
+  .jexa-float-label {
+    left: 23px;
+    top: 27px;
+  }
+  .jexa-corner-mark {
+    right: 22px;
+    bottom: 22px;
+  }
+  .jexa-status {
+    display: inline;
+    font-size: 7px;
+  }
+}
