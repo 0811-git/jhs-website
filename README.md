@@ -1,8 +1,8 @@
 # 蒋沪昇 · Pxander
 
-[个人网站](https://0811-git.github.io/jhs-website/) · [Jexa](https://0811-git.github.io/jhs-website/jexa.html) · [DeepSeek 余额小组件](https://0811-git.github.io/jhs-website/deepseek.html) · [机械制图练习](https://0811-git.github.io/jhs-website/cad.html)
+[个人网站](https://0811-git.github.io/jhs-website/) · [Jexa](https://0811-git.github.io/jhs-website/#jexa) · [DeepSeek 余额小组件](https://0811-git.github.io/jhs-website/#deepseek) · [机械制图练习](https://0811-git.github.io/jhs-website/#cad)
 
-首页介绍我的学习经历和代表作品，也提供简历打印。Jexa 展示开发中的聊天界面，DeepSeek 展示示例用量，机械制图页支持拖动或按方向键旋转三维模型。
+首页直接展示三个交互作品和个人介绍，也提供简历打印。旧的作品页地址会自动定位到首页对应的作品。Jexa 展示开发中的聊天界面，DeepSeek 展示示例用量，机械制图页支持拖动或按方向键旋转三维模型。
 
 ## 预览与发布
 

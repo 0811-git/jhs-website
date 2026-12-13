@@ -7,13 +7,14 @@
   <meta name="theme-color" content="#fcfbf7">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <title>蒋沪昇 · Pxander | 个人作品集</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="shape-grid/shape-grid.css">
-  <link rel="stylesheet" href="widget.css">
+  <link rel="stylesheet" href="style.css?v=inline1">
+  <link rel="stylesheet" href="shape-grid/shape-grid.css?v=inline1">
+  <link rel="stylesheet" href="projects.css?v=inline1">
+  <link rel="stylesheet" href="widget.css?v=inline1">
   <script defer src="widget.js"></script>
   <script defer src="shaft.js"></script>
-  <script defer src="main.js"></script>
-  <script defer src="shape-grid/shape-grid.js"></script>
+  <script defer src="main.js?v=inline1"></script>
+  <script defer src="shape-grid/shape-grid.js?v=inline1"></script>
 </head>
 <body>
   <div id="shape-grid-root" aria-hidden="true"></div>
@@ -22,8 +23,6 @@
     <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
     <symbol id="dark" viewBox="0 0 24 24"><path d="M20.9 13.65A9.05 9.05 0 0 1 10.35 3.1a9 9 0 1 0 10.55 10.55Z"/></symbol>
     <symbol id="light" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 1v2.2M12 21v2M1 12h2.2m17.6 0H23M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6m0-15.6-1.6 1.6M5.8 18.2l-1.6 1.6"/></symbol>
-    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><rect x="14" y="14" width="7" height="7" rx="1.2"/></symbol>
-    <symbol id="list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></symbol>
     <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
     <symbol id="menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
     <symbol id="print" viewBox="0 0 24 24"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h1"/></symbol>
@@ -55,9 +54,9 @@
           </g>
           <path d="M5 27q-1-8 5-14M2 17q0-5 4-9M49 58q10-4 12-14m3 9-5 7"/>
         </svg></span>
-        <span class="name" aria-hidden="true"><span id="name-slot">蒋沪昇</span><span class="stop" aria-hidden="true"></span><svg class="swash" viewBox="0 0 343 28" aria-hidden="true" preserveAspectRatio="none"><path fill="currentColor" d="M1 18Q148-10 334 8q15 3 0 5Q199 5 104 20q82-9 137-2 6 2 0 4Q114 20 74 27q-9 2-13-5-1-2 8-5Q37 19 6 25q-7 0-5-7Z"/></svg></span>
+        <span class="name" aria-hidden="true"><span id="name-slot"><span class="suggestion hold">蒋沪昇</span></span><span class="stop" aria-hidden="true"></span><svg class="swash" viewBox="0 0 343 28" aria-hidden="true" preserveAspectRatio="none"><path fill="currentColor" d="M1 18Q148-10 334 8q15 3 0 5Q199 5 104 20q82-9 137-2 6 2 0 4Q114 20 74 27q-9 2-13-5-1-2 8-5Q37 19 6 25q-7 0-5-7Z"/></svg></span>
         </h1>
-        <p>在宁波学机械数控，喜欢设计、编程和摄影。<br>最近在做一款聊天应用 <a class="inline" href="jexa.html">Jexa<svg class="i"><use href="#ne"/></svg></a></p>
+        <p>在宁波学机械数控，喜欢设计、编程和摄影。<br>最近在做一款聊天应用 <a class="inline" href="#jexa">Jexa<svg class="i"><use href="#down"/></svg></a></p>
         <a class="capsule primary" href="#works">查看作品 <svg class="i"><use href="#down"/></svg></a>
       </div>
       <div class="portrait"><svg role="img" aria-labelledby="illustration-title" width="650" height="508" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 508" fill="none">
@@ -167,35 +166,66 @@
     </section>
 
     <section class="block" id="works" aria-labelledby="selected">
-      <div class="section-head">
-        <h2 id="selected"><img src="mark.svg" width="32" height="32" alt="">代表作品</h2>
-        <div class="view" role="group" aria-label="作品排列方式">
-          <button aria-label="网格视图" title="网格视图" aria-pressed="true" data-layout="grid"><svg class="i"><use href="#grid"/></svg></button>
-          <button aria-label="列表视图" title="列表视图" aria-pressed="false" data-layout="list"><svg class="i"><use href="#list"/></svg></button>
+      <h2 id="selected"><img src="mark.svg" width="32" height="32" alt="">代表作品</h2>
+
+      <article id="jexa" aria-labelledby="jexa-title">
+        <div class="jexa-split">
+          <div class="jexa-copy">
+            <h3 id="jexa-title"><img src="jexa.png" alt="">Jexa <span class="status">开发中</span></h3>
+            <div class="jexa-tagline">聊聊今天，<br>分享<span>这一刻。</span></div>
+            <p>Jexa 是我正在开发的聊天应用。我把会话、相册和日历放在一起，约好周末见面，顺手就能把上次的合照发给朋友。</p>
+            <div class="jexa-tabs"><a href="messages-light.png">消息首页</a><a href="chat-light.png">聊天页</a></div>
+            <small>Flutter · SwiftUI　/　开发版界面</small>
+          </div>
+          <div class="jexa-stage">
+            <div class="jexa-device"><div class="jexa-display"><img loading="lazy" src="messages-light.png" alt="Jexa 消息首页演示图"></div></div>
+          </div>
         </div>
-      </div>
-      <div class="projects" id="projects">
-        <a class="project" href="jexa.html" aria-label="查看 Jexa 聊天应用，开发中">
-          <span class="cover jexa-art" aria-hidden="true">
-            <span class="phone"><img src="messages-light.png" alt=""></span>
-            <img class="jexa-logo" src="jexa.png" alt="">
-          </span>
-          <span class="caption"><span class="project-name">Jexa <span class="status">开发中</span></span><span class="sub">移动聊天应用 · iOS / Android</span></span>
-          <svg class="i arrow"><use href="#ne"/></svg>
-        </a>
-        <a class="project" href="deepseek.html" aria-label="查看 DeepSeek 余额小组件">
-          <span class="cover widget-art" aria-hidden="true"></span>
-          <span class="caption"><span class="project-name">DeepSeek 余额小组件</span><span class="sub">Windows 工具 · PowerShell / WPF</span></span>
-          <svg class="i arrow"><use href="#ne"/></svg>
-        </a>
-        <a class="project" href="cad.html" draggable="false" aria-label="查看 CAD 机械制图练习，移动鼠标预览，拖动旋转，点击打开详情">
-          <span class="cover cad-art" aria-hidden="true"><img src="mechanical.svg" alt=""><img class="guides" src="guides.svg" alt="">
-            <span class="cad-badge"><svg class="i" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7Zm0 20V12L3 7m9 5 9-5"/></svg>3D</span>
-          </span>
-          <span class="caption"><span class="project-name">机械制图练习</span><span class="sub">零件与装配图 · 中望 CAD</span></span>
-          <svg class="i arrow"><use href="#ne"/></svg>
-        </a>
-      </div>
+      </article>
+
+      <article id="deepseek" aria-labelledby="deepseek-title">
+        <div class="case-title">
+          <h3 id="deepseek-title">DeepSeek 余额小组件</h3>
+          <button type="button" data-widget class="capsule widget-toggle" aria-pressed="false" aria-controls="widget-preview">
+            <svg class="i" aria-hidden="true"><use href="#dark"/></svg><span>切换为深色</span>
+          </button>
+        </div>
+        <figure class="widget-figure">
+          <div id="widget-preview" class="cover widget-art widget-demo">
+            <span>DeepSeek API · 可用余额 ¥ 86.42 · 今日消费 ¥ 1.26 · 本月消费 ¥ 13.58</span>
+          </div>
+          <figcaption>界面预览 · 金额和用量均为示例数据</figcaption>
+        </figure>
+        <div class="widget-notes">
+          <div>
+            <h4>Windows 桌面工具</h4>
+            <span>PowerShell / WPF</span>
+          </div>
+          <div>
+            <p>写代码时，我想随时知道今天用了多少 Token、还剩多少余额。于是我做了这个桌面小组件，每 60 秒自动更新一次。</p>
+            <p>我把当天和本月的消费放在余额旁边。想知道用量为什么变了，还能对照最近一周的曲线，看看今天的输入、输出和缓存命中率。</p>
+          </div>
+        </div>
+      </article>
+
+      <article id="cad" aria-labelledby="cad-title" class="cad-split">
+        <div class="cad-copy">
+          <span class="cad-label"><img src="mark.svg" alt="" width="21" height="21">中望 CAD · 零件与装配图</span>
+          <h3 id="cad-title">机械制图练习</h3>
+          <p>我用中望 CAD 绘制轴类、叉架类和箱体类零件图，也练习在装配图里表达多个零件的配合关系。</p>
+          <p>画阶梯轴时，我会先找出中心线，沿轴向确认每一段的直径和长度。换到装配图，还要看轴肩的位置，以及零件装在一起后怎样定位。</p>
+        </div>
+        <div class="cad-view">
+          <div class="cover cad-art cad-demo"><img src="mechanical.svg" alt="阶梯轴与法兰结构的轴测示意图"><img class="guides" src="guides.svg" alt=""></div>
+          <div class="cad-tools" hidden>
+            <small>左右拖动旋转，双击复位</small>
+            <button type="button" data-end>端面</button>
+            <button type="button" data-side>侧面</button>
+            <button type="button" data-home>复位</button>
+          </div>
+          <div class="under"><small>结构示意，非加工图纸。</small><button data-cad class="text-btn" aria-pressed="true">隐藏辅助线</button></div>
+        </div>
+      </article>
     </section>
 
     <section class="block about" id="about" aria-labelledby="about-title">

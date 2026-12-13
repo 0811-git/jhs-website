@@ -34,6 +34,6 @@ new MutationObserver(renderGrid).observe(page, {attributes:true, attributeFilter
 motion.addEventListener('change',renderGrid);
 document.addEventListener('visibilitychange',renderGrid);
 renderGrid();
-const showcase=document.getElementById('jexa-showcase');
+const showcase=document.getElementById('jexa');
 if (showcase) mountJexa(showcase);
 mountHeadline();

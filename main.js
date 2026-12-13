@@ -50,8 +50,7 @@ window.addEventListener('pageshow', e => {
   if (e.persisted) applyTheme(setting('theme') === 'dark');
 });
 
-const projects = $('#projects');
-if (projects) {
+if ($('#works')) {
   const links = $$('a', nav);
   function activeSection() {
     const bottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4;
@@ -69,17 +68,6 @@ if (projects) {
   window.addEventListener('resize', activeSection);
   window.addEventListener('pageshow', activeSection);
   activeSection();
-
-  function layout(view) {
-    projects.classList.toggle('rows', view === 'list');
-    $$('[data-layout]').forEach(btn => btn.setAttribute('aria-pressed', String(btn.dataset.layout === view)));
-    activeSection();
-  }
-  $$('[data-layout]').forEach(btn => btn.onclick = () => {
-    layout(btn.dataset.layout);
-    remember('layout', btn.dataset.layout);
-  });
-  layout(setting('layout') === 'list' ? 'list' : 'grid');
 }
 
 const model = $('.cad-art');
@@ -100,7 +88,7 @@ if (model) {
   }
 }
 
-// Only the printable resume uses a dialog. Project links use native navigation.
+// Only the printable resume uses a dialog. The work samples are all on the homepage.
 const dialog = $('dialog');
 if (dialog) {
   const detail = $('#detail');

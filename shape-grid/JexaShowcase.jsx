@@ -1,20 +1,21 @@
 // Local Jexa showcase. The checkable feedback is illustrative, not a customer endorsement.
-import React,{useEffect,useState} from 'react';
+import React,{useEffect,useRef,useState} from 'react';
 import {createRoot} from 'react-dom/client';
 
 const sections = ['反馈演示','消息首页','聊天页'];
 const feedback=[
   ['会话分类','很快就能找到家人群。','M3 5h7l2 3h9v11H3z'],
-  ['查看日程','今天的安排一眼就能看到。','M4 5h16v16H4zM4 10h16M8 3v4m8-4v4m-8 7h2m4 0h2'],
+  ['查看日程','一眼看清今天的安排。','M4 5h16v16H4zM4 10h16M8 3v4m8-4v4m-8 7h2m4 0h2'],
   ['分享照片','选好照片就能接着聊。','M3 4h18v16H3zM3 16l6-6 5 5 3-3 4 4M15 8h.01']
 ];
 const descriptions=[
-  '我把聊天、相册和日历放在同一页。约好周末见面，翻到上次的合照，顺手就能发给朋友。',
+  'Jexa 是我正在开发的聊天应用。我把会话、相册和日历放在一起，约好周末见面，顺手就能把上次的合照发给朋友。',
   '最近的会话按工作、家人和群聊分类。往上看是今天的安排，还有刚整理过的照片。',
   '我在打磨消息气泡和输入栏。向上翻旧消息时，我希望每次停下，都能接着刚才那行读下去。'
 ];
 
 function FeedbackPhone(){
+  const phone=useRef(null);
   const [done,setDone]=useState(0);
   const [playing,setPlaying]=useState(true);
   const [round,setRound]=useState(0);
@@ -36,13 +37,24 @@ function FeedbackPhone(){
       }
     }
     setDone(0);
-    timer=setTimeout(tick,920);
-    motion();
+    // Start the demo when the visitor reaches the phone on the homepage.
+    let observer;
+    function start(){
+      observer?.disconnect();
+      timer=setTimeout(tick,920);
+    }
+    if (reduce.matches) motion();
+    else if ("IntersectionObserver" in window) {
+      observer=new IntersectionObserver(([entry])=>{
+        if (entry.intersectionRatio>=.42) start();
+      },{threshold:.42});
+      observer.observe(phone.current);
+    } else start();
     reduce.addEventListener('change',motion);
-    return ()=>{clearTimeout(timer);reduce.removeEventListener('change',motion);};
+    return ()=>{observer?.disconnect();clearTimeout(timer);reduce.removeEventListener('change',motion);};
   },[round,playing]);
   const count=[1,2,4].filter(mask=>done & mask).length;
-  return <div className="feedback-ui">
+  return <div ref={phone} className="feedback-ui">
     <div className="phone-status"><b>9:41</b><span/><svg viewBox="0 0 37 12" width="34" fill="currentColor"><path d="M0 7h2v4H0zM4 5h2v6H4zm4-2h2v8H8zm4-2h2v10h-2z"/><rect x="19" y="2" width="15" height="8" rx="2"/><path d="M35 4h1v4h-1z"/></svg></div>
     <div className="fb-title"><img src="jexa.png" alt="" /> Jexa</div>
     <div className="fb-head"><b>体验反馈</b><span>{count} / 3</span></div>
@@ -66,8 +78,8 @@ function JexaShowcase(){
   const [tab,setTab]=useState(0);
   return <div className="jexa-split">
     <div className="jexa-copy">
-      <h1><img src="jexa.png" alt=""/>Jexa <span className="status">开发中</span></h1>
-      <h2>聊聊今天，<br/>分享<span>这一刻。</span></h2>
+      <h3 id="jexa-title"><img src="jexa.png" alt=""/>Jexa <span className="status">开发中</span></h3>
+      <div className="jexa-tagline">聊聊今天，<br/>分享<span>这一刻。</span></div>
       <p aria-live="polite">{descriptions[tab]}</p>
       <div className="jexa-tabs" role="group" aria-label="选择手机演示界面">
         {sections.map((s,i)=><button type="button" key={s} data-screen={['feedback','messages','chat'][i]} aria-pressed={i===tab} onClick={()=>setTab(i)}>{s}</button>)}

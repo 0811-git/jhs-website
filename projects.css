@@ -1,26 +1,11 @@
-/* Standalone project pages share the homepage masthead and grid. */
-.project-page main {padding-top:clamp(24px,3.2vw,52px)}
-.prev-ico {transform:rotate(90deg)}
-.next-ico {transform:rotate(-90deg)}
-.case-links {
-  display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:22px;
-  margin-top:clamp(40px,5vw,80px);border-top:1px solid var(--rule);
-  padding:30px 0;
-}
-.case-links a {display:flex;align-items:center;gap:18px;width:fit-content;font-size:clamp(16px,1.45vw,22px);font-weight:650;line-height:1.45;transition:color .2s}
-.case-links small {display:block;font-size:13px;font-weight:500;margin-bottom:6px;letter-spacing:.04em}
-.case-links a:last-child {text-align:right;justify-self:end}
-.case-links a:hover {color:var(--orange)}
-.case-links .i {width:24px;height:24px;transition:translate .2s}
-.case-links a:hover .prev-ico {translate:-4px}
-.case-links a:hover .next-ico {translate:4px}
-.case-index {padding:8px}
-.case-index img {transition:transform .42s}
-.case-index:hover img {transform:rotate(90deg)}
+/* Every project is visible in document order. Older page links target these sections. */
+#works {--project-gap:clamp(44px,5.8vw,80px);padding-bottom:var(--project-gap)}
+#works article {scroll-margin-top:24px}
+#works article + article {position:relative;margin-top:calc(var(--project-gap) * 2)}
+#works article + article::before {content:"";position:absolute;top:calc(0px - var(--project-gap));inset-inline:0;height:1px;background:var(--rule)}
 
-/* Software preview */
 .case-title {display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:clamp(22px,2.4vw,32px)}
-.case-title h1,.cad-copy h1 {font-size:clamp(35px,3.65vw,54px);font-weight:750;letter-spacing:-.04em;line-height:1.22}
+.case-title h3,.cad-copy h3 {font-size:clamp(35px,3.65vw,54px);font-weight:750;letter-spacing:-.04em;line-height:1.22}
 .widget-toggle {flex-shrink:0;gap:8px;padding:12px 17px;background:var(--tint);font-size:14px}
 .widget-toggle .i {width:17px;height:17px}
 .widget-toggle:hover {color:var(--paper);background:var(--ink)}
@@ -29,7 +14,7 @@
 .widget-demo .ds-window {width:76.5%}
 .widget-figure figcaption {text-align:right;color:var(--muted);font-size:13px;margin-top:11px}
 .widget-notes {display:grid;grid-template-columns:1fr 1.75fr;gap:7%;margin:38px 0 18px}
-.widget-notes h2 {font-size:clamp(22px,2.1vw,30px);letter-spacing:-.03em;margin-bottom:8px}
+.widget-notes h4 {font-size:clamp(22px,2.1vw,30px);letter-spacing:-.03em;margin:0 0 8px;line-height:1.35}
 .widget-notes span {font-size:15px;color:var(--muted)}
 .widget-notes p:first-child {margin-top:0}
 .widget-notes p:last-child {margin-bottom:0}
@@ -38,7 +23,7 @@
 /* Drawing and model */
 .cad-split {display:grid;grid-template-columns:.77fr 1.23fr;gap:6.5%;align-items:center}
 .cad-label {display:flex;align-items:center;gap:10px;color:var(--ink2);font-size:15px;font-weight:600}
-.cad-copy h1 {margin:20px 0 26px;font-size:clamp(38px,4.45vw,64px)}
+.cad-copy h3 {margin:20px 0 26px;font-size:clamp(38px,4.45vw,64px)}
 .cad-demo {aspect-ratio:1.34;user-select:none}
 .cad-view .under {margin-bottom:0}
 .cad-view .cad-tools button {padding:8px 18px;font-size:14px}
@@ -50,35 +35,23 @@
   .cad-view .cad-tools small {font-size:12px}
 }
 @media(max-width:760px) {
-  .project-page main {padding-top:26px}
-  .case-title h1 {font-size:clamp(24px,5vw,32px)}
+  .case-title h3 {font-size:clamp(24px,5vw,32px)}
   .widget-toggle {font-size:12px;padding:10px 13px}
   .widget-notes,.cad-split {grid-template-columns:1fr;gap:18px}
   .widget-notes {margin-top:30px}
-  .widget-notes h2 {margin-bottom:1px}
+  .widget-notes h4 {margin-bottom:1px}
   .widget-notes span {font-size:13px}
   .widget-notes p,.cad-copy p {font-size:15px}
   .cad-label {font-size:13px;gap:7px}
   .cad-label img {width:18px;height:18px}
-  .cad-copy h1 {margin:12px 0 16px;font-size:clamp(34px,8.6vw,44px)}
+  .cad-copy h3 {margin:12px 0 16px;font-size:clamp(34px,8.6vw,44px)}
   .cad-copy p:last-child {margin-bottom:6px}
   .cad-view .cad-tools {padding-top:12px}
-  .case-links {grid-template-columns:1fr 1fr;gap:10px;padding:24px 0}
-  .case-links .case-index {display:none}
-  .case-links a {font-size:14px;gap:9px}
-  .case-links .i {width:18px;height:18px}
-  .case-links small {font-size:12px}
 }
 @media(max-width:520px) {
-  .case-title {flex-wrap:wrap;gap:15px;margin-bottom:16px}
-  .case-title h1 {font-size:clamp(24px,6.7vw,32px)}
+  .case-title {gap:6px;margin-bottom:16px}
+  .case-title h3 {font-size:clamp(23px,6.8vw,32px)}
   .widget-figure figcaption {font-size:12px;text-align:center}
-  .widget-toggle {padding:8px 12px;gap:6px}
-  .case-links {grid-template-columns:auto auto}
-  .case-links a {font-size:13px;gap:5px}
-  .case-links .i {width:15px;height:15px}
-}
-@media(prefers-reduced-motion:no-preference) {
-  .project-page main > article {animation:page-enter .42s ease-out}
-  @keyframes page-enter {from {opacity:.4;transform:translateY(9px)}}
+  .widget-toggle {width:40px;height:40px;padding:0;gap:0}
+  .widget-toggle span {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 }

@@ -31,14 +31,14 @@
 /* The phone is live UI in the feedback view and a project screenshot in the other two. */
 .jexa-split {display:grid;grid-template-columns:.98fr 1.02fr;align-items:center;gap:4%;padding:0}
 .jexa-copy {padding:0}
-.jexa-copy h1 {display:flex;align-items:center;font-size:30px;font-family:Arial,"Microsoft YaHei",sans-serif;letter-spacing:-.05em;gap:10px;margin:0}
-.jexa-copy h1 img {width:39px;border-radius:11px;box-shadow:0 2px 9px #17304b1a}
-.jexa-copy h2 {display:block;font-weight:800;font-size:clamp(38px,5.1vw,68px);letter-spacing:-.056em;line-height:1.24;margin:26px 0 18px}
-.jexa-copy h2 span {color:#0873fa}
-.night .jexa-copy h2 span {color:#67b5ff}
+.jexa-copy h3 {display:flex;line-height:1.1;font-weight:800;align-items:center;font-size:30px;font-family:Arial,"Microsoft YaHei",sans-serif;letter-spacing:-.05em;gap:10px;margin:0}
+.jexa-copy h3 img {width:39px;border-radius:11px;box-shadow:0 2px 9px #17304b1a}
+.jexa-tagline {display:block;-webkit-text-stroke:.018em;font-weight:800;font-size:clamp(38px,5.1vw,68px);letter-spacing:-.056em;line-height:1.24;margin:26px 0 18px}
+.jexa-tagline span {color:#0873fa}
+.night .jexa-tagline span {color:#67b5ff}
 .jexa-copy p {font-size:clamp(16px,1.25vw,18px);line-height:1.9;max-width:22em;margin:0 0 26px;min-height:5.7em}
 .jexa-tabs {display:inline-flex;border-radius:30px;gap:2px;background:var(--tint);padding:4px;max-width:100%}
-.jexa-tabs button {border-radius:24px;padding:9px clamp(10px,1.4vw,17px);font-size:14px;line-height:1.5;font-weight:600;white-space:nowrap}
+.jexa-tabs :is(button,a) {border-radius:24px;padding:9px clamp(10px,1.4vw,17px);font-size:14px;line-height:1.5;font-weight:600;white-space:nowrap}
 .jexa-tabs button[aria-pressed=true] {background:var(--ink);color:var(--paper)}
 .jexa-tabs button[aria-pressed=false]:hover {color:#1477ef}
 .jexa-copy small {display:block;font-size:13px;margin-top:18px}
@@ -80,18 +80,18 @@
 .fb-again svg {width:6cqw}
 .fb-home {position:absolute;width:33%;height:1.55cqw;background:#101010;border-radius:30px;bottom:3cqw;left:33.5%}
 @media(max-width:760px){
-  .jexa-tabs button {padding:8px 9px;font-size:13px}
-  .jexa-copy p {font-size:14px;margin-bottom:16px;min-height:0}
-  .jexa-copy h2 {margin:18px 0 12px}
-  .jexa-copy small {font-size:12px}
+  .jexa-tabs :is(button,a) {padding:10px clamp(11px,3.7vw,18px);font-size:13px}
+  .jexa-copy p {font-size:15px;margin-bottom:15px;min-height:0}
+  .jexa-tagline {margin:18px 0 12px}
   .jexa-split {grid-template-columns:1fr;gap:17px}
   .jexa-stage {padding:22px 0;border-radius:18px}
-  .jexa-copy h1 {font-size:23px}
-  .jexa-copy h1 img {width:32px}
-  .jexa-copy h2 {font-size:clamp(22px,6.6vw,36px);line-height:1.35;margin:14px 0 10px}
-  .jexa-copy h2 br {display:none}
-  .jexa-copy p {line-height:1.7;max-width:none}
-  .jexa-copy small {margin-top:10px}
-  .jexa-device {width:min(72%,232px)}
+  .jexa-copy h3 {font-size:23px}
+  .jexa-copy h3 img {width:32px}
+  .jexa-tagline {font-size:clamp(22px,6.6vw,36px);line-height:1.35;margin:14px 0 10px}
+  .jexa-tagline br {display:none}
+  .jexa-copy p {line-height:1.7;max-width:none;min-height:3.4em}
+  .jexa-copy small {font-size:12px;margin-top:9px}
+  .jexa-device {width:min(72%,clamp(204px,26svh,238px))}
 }
+@media(max-width:470px) { .jexa-copy p {min-height:5.1em} }
 @media print {#hello-prefix::before,#name-slot::before {visibility:visible} .hello-ink,.suggestion {display:none}}

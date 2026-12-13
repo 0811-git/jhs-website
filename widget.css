@@ -19,7 +19,6 @@
   background:radial-gradient(var(--iris) .08cqw,transparent .11cqw) top right / 1.42cqw 1.42cqw;
   mask-image:radial-gradient(ellipse 43% 63% at 95% 0%,#000,transparent);
 }
-.project:is(:hover,:focus-visible) .ds-window {transform:translateY(-.5cqw) scale(1.035)}
 .ds-bar,.ds-summary,.ds-head,.ds-days,.ds-row,.ds-rate,.ds-refresh {display:flex;align-items:center}
 .ds-bar {height:14%;padding-inline:3.5%;gap:.66cqw;color:var(--secondary);font-size:1.26cqw}
 .ds-mark {width:2.05cqw;color:var(--iris)}
@@ -55,8 +54,6 @@
 .ds-row b {color:var(--text);margin-left:auto;font-weight:600}
 .ds-row::before {background:#9262ec}
 .ds-row:last-child::before {background:#ffac7a}
-.project:hover .ds-tokens {transform:translate(-.45cqw,-.4cqw)}
-.project:hover .ds-rate {transform:translateY(-.55cqw)}
 .widget-art.ds-night {
   --surface:#24232d;--text:#f8f7ff;--secondary:#c9c4d8;--iris:#c698ff;
   --glass:#242135dd;--rim:#ffffff2e;--rule-ds:#fff2;
@@ -65,22 +62,6 @@
 .ds-night .ds-stage {background:#292336}
 .ds-night .ds-ribbons {opacity:.55;filter:saturate(1.22) brightness(.72)}
 .ds-night .ds-graph g {fill:#31283b}
-/* The card needs larger type than the full-page illustration. */
-.project .ds-window {width:88%}
-.project .ds-bar {font-size:1.7cqw}
-.project .ds-mark {width:3cqw}
-.project .ds-bar b {font-size:2.42cqw}
-.project .ds-refresh,.project .ds-divider,.project .ds-divider+span {display:none}
-.project .ds-sample {margin-left:auto;font-size:1.65cqw}
-.project .ds-total,.project .ds-cost {font-size:1.98cqw}
-.project .ds-total strong {font-size:5.35cqw}
-.project .ds-cost b {font-size:2.65cqw}
-.project .ds-head,.project .ds-rate {font-size:1.84cqw}
-.project .ds-tokens .ds-head,.project .ds-row {font-size:1.66cqw}
-.project .ds-head small,.project .ds-days {font-size:1.5cqw}
-.project .ds-rate b {font-size:2cqw}
-.project .ds-row {height:3.48cqw}
-
 /* Reflow the white window on phones so all three panels stay readable. */
 @media (max-width:760px) {
   .widget-demo {aspect-ratio:.90}
