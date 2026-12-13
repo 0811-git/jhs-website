@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 508" fill="none">
+<title>戴圆框眼镜、穿橙色连帽衫的少年在电脑前创作，桌上放着一台相机</title>
+<defs>
+ <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.8" cy="1.8" r="1.16" fill="#ec6936" opacity=".65"/></pattern>
+ <pattern id="shade" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(29)"><path stroke="#211f1e" stroke-width="1" d="M1 0V4"/></pattern>
+ <pattern id="mesh" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".83" fill="#77736b"/></pattern>
+ <path id="spark" d="M0-22C2-6 4-4 17 0 5 2 3 6 0 22-2 7-4 4-17 0-4-4-3-6 0-22Z"/>
+</defs>
+<g stroke="#1d1d1b" stroke-linecap="round" stroke-linejoin="round">
+<!-- A screen-printed sun behind the portrait -->
+<g stroke="none"><path fill="#ffe7cf" d="M126 337C113 190 218 80 341 83c123-3 204 86 206 217-1 64-23 121-59 160H185c-26-30-55-72-59-123Z"/>
+<path fill="url(#dots)" d="M189 254Q220 128 375 94c100 2 197 106 183 241-4 45-19 87-39 118H176Z" opacity=".57"/>
+<path fill="#ffe7cf" d="M122 323Q154 82 335 84q168 0 169 214l-14 154H172Z" opacity=".75"/></g>
+<!-- Flying paper plane -->
+<path stroke-width="2.5" stroke-dasharray="6 8" d="M464 186c59 4 87-48 64-59-17-8-31 11-21 25 19 27 65-12 72-57"/>
+<g transform="rotate(-7 565 75)" stroke-width="3.5"><path fill="#fffefa" d="M519 58 616 30l-38 79-18-28-22 8 2-20Z"/>
+<path fill="#ff692c" d="m540 69-2 20 22-8-6-9 55-38Z"/>
+<path d="M538 89l16-17 60-41M519 58l21 11"/></g>
+<!-- Floating pencil marks -->
+<use href="#spark" transform="translate(173 83) rotate(8) scale(1.02)" fill="#ff6527" stroke-width="2.8"/>
+<use href="#spark" transform="translate(142 106) scale(.49)" fill="#21211f" stroke-width="2.8"/>
+<use href="#spark" transform="translate(555 331) scale(.87)" fill="#ff682d" stroke-width="3.1"/>
+<use href="#spark" transform="translate(589 307) scale(.42)" fill="#1d1d1b" stroke-width="3.1"/>
+<path d="m73 261-24-11m41-5-15-30m-15 65-29-4" stroke-width="5.8" stroke="#ff612b"/>
+<g transform="translate(117 184) rotate(-14)" stroke-width="6.2">
+<path d="m-20-15-21 14 21 16M20-15 40 0 20 14M10-29-9 28"/></g>
+<g transform="translate(557 228) rotate(15)" stroke-width="3.8">
+<path fill="#fffdf6" d="m-8-38 16 0 1 10 8 3 8-5 10 12-7 7 2 8 10 3-2 15-11 0-5 7 4 9-14 7-6-9-10 0-6 9-14-7 3-10-6-6-10 1-3-15 10-4 2-8-8-7 10-12 9 6 8-3Z"/>
+<circle r="14.5" fill="#ff692c"/><circle r="6.2" fill="#fffdf6" stroke-width="2.4"/></g>
+<!-- Hoodie -->
+<g stroke-width="5">
+<path fill="#ff692d" d="M283 264q-30 1-41 29-44 13-54 39l-32 132 387 1c-14-77-20-134-66-161 4-18-24-51-67-56Z"/>
+<path fill="#df471a" stroke="none" d="M198 330q71-57 117-15l34 52 15 57 34-63 42-37-10 41 72-19-18 24 25 82H192Z"/>
+<path fill="#ff702e" d="M342 356c-33-24-118-31-100-69q9-28 48-32l114-22c40 8 71 26 73 58 2 29-60 44-97 67"/>
+<path fill="#1d1d1b" stroke-width="3" d="M281 277q19-23 99-25 34 0 55 29-38 18-75 68z"/>
+<path fill="#fff8ed" d="M313 264q11 35-8 43l50 36q39-38 56-47l-12-68Z"/>
+<path fill="#22211f" d="M311 268q6 15 3 35c24 1 55-13 69-32l10-23-66 4Z" stroke="none"/>
+<path stroke-width="3.4" d="M268 285q47 19 85 61 28-36 80-64m-163 18 44 16m85 3q11-15 55-24m23 9-23 23m-27 22q36-23 58-9m-95 67q28-43 68-47m-12 16-24 12"/>
+<path d="M491 324q17 30 12 59m-64-22 24-4-15 9" stroke-width="2.7"/>
+<path stroke="none" fill="url(#shade)" d="m415 386 69-21-50 13-40 20-12 16Zm4-69 42-20 7 13-28 16-31 13Z"/>
+<circle cx="321" cy="347" r="5" fill="#262522" stroke-width="2.5"/><circle cx="390" cy="346" r="5" fill="#262522" stroke-width="2.5"/>
+<path d="M322 348q-4 9-4 38m72-39q-8 14-7 57" stroke-width="10"/>
+<path d="M322 348q-4 9-4 38m72-39q-8 14-7 57" stroke="#fffdf6" stroke-width="4.5"/>
+<path fill="#ff692d" d="M528 389c4 15 20 36 16 65l-17 12-144 3 20-52q23-33 86-27"/>
+<path d="M421 398q7 14 18 18m1-19 8 9m-54 11q13-7 26 7 10 15 8 41" stroke-width="3.2"/>
+<path stroke="none" fill="url(#shade)" d="m409 408 22 28 6 25h44l-11-66-30 1Z"/>
+</g>
+<!-- Head and hair -->
+<g transform="rotate(-6 339 170)">
+<path fill="#1d1d1b" stroke-width="4.3" d="M251 204c-26-25-41-73-18-115l173-34q78 23 49 134 8 25-13 46l-1-14q-16 34-49 38Z"/>
+<path fill="#fff8ed" stroke-width="5" d="M245 155c-8 16-4 54 1 73 9 37 43 62 86 61 45-1 72-18 83-42 31 0 51-41 33-53q-16-11-32 9l-10-66-73-43-77 24Z"/>
+<path stroke-width="3.3" d="M427 218q7-13 13-10m-10 6q14 3 1 16"/>
+<path fill="url(#shade)" stroke="none" d="M391 265q17-13 18-27l5 7q-7 24-40 36l-15 3Z"/>
+<path stroke-width="4.8" d="M250 170q11-10 25-6m54-5q13-6 27 1"/>
+<path stroke-width="3.6" d="M299 206q-13 13 1 15"/>
+<g fill="#1d1d1b" stroke-width="2"><ellipse cx="271" cy="198" rx="4.8" ry="9"/><ellipse cx="345" cy="196" rx="5" ry="9.3"/></g>
+<path fill="#21211f" stroke-width="3.4" d="M295 238q19 4 38-5c-4 27-29 32-38 5Z"/>
+<path fill="#ff8253" stroke="none" d="M303 248q10-6 21-1-9 11-21 1Z"/>
+<g fill="#ff945d" stroke="none" opacity=".75"><ellipse cx="262" cy="227" rx="14" ry="6"/><ellipse cx="363" cy="225" rx="18" ry="7.5"/></g>
+<path stroke-width="1.9" d="m254 229 3-5m4 6 3-6m5 5 3-5m81 5 4-7m4 7 4-8m4 7 4-7"/>
+<g stroke-width="4.8"><circle cx="263" cy="199" r="31"/><circle cx="348" cy="197" r="34"/>
+<path d="M294 195q9-8 20-2m67-2 42-7m-191 8-7-1"/></g>
+<path stroke-width="2.5" d="M239 211q-6-13 4-25m76 14q1 12 11 18" opacity=".5"/>
+<path stroke-width="3.5" fill="#1d1d1b" d="M228 171q-11-15-12-29l-9 9q-1-19 9-31-28-8-21-34 5 12 18 10-4-26 42-49l-18-3q21-13 44-10 14-22 48-15L318 9q34-4 54 14 31-17 55 11-16-6-25 3 32-4 51 24 18 2 25 28l-16-7q20 21 6 54l-5-9q-1 32-24 60-16-2-23 18c-9-4-14-19-16-33-11-12-12-27-14-44q-17 18-37 19l9-16q-31 22-88 18 17-6 27-21-21 16-52 14l-7 32Z"/>
+<path d="M314 22Q288-14 267 13m49 9Q292 4 281 26m167 45q24-16 33 6" stroke-width="4.6"/>
+<g stroke="#fff8ed" stroke-width="3.2"><path d="M232 99q1-12 21-25m8-5 8-4m115-9q20-6 40 17m8 7 3 5M248 122q33-6 46-23m65 5q-5 12-30 19" opacity=".88"/></g>
+</g>
+<!-- Sleeve cuff and hand -->
+<g stroke-width="4.6">
+<path fill="#f55d29" d="M399 411q29 9 25 54h-44l6-44Z"/>
+<path d="m405 425 6 6m-6 4 8 9m-10 0 9 11m-10-1 3 5" stroke-width="2.2"/>
+<path fill="#fff8ed" d="M392 424q-18-5-33 1l-27 15 2 20h61q9-30-3-36Z"/>
+<path stroke-width="3.3" d="M377 436q-10 4-16 13m27-8-12 13"/>
+</g>
+<!-- Compact camera and ribbed focus ring -->
+<g transform="translate(455 377) rotate(5 66 45)">
+<path fill="#242421" stroke-width="4" d="M-1 23q0-6 5-6h31L47 3l38 1 10 14h27q7 0 7 8l1 60q0 7-7 7H5q-6 0-6-7Z"/>
+<path stroke="#fff8ed" d="m45 18 7-9h28l5 10M4 41v40q0 6 6 6h13m86-1h11q4 0 4-5V49" stroke-width="2.3"/>
+<rect x="9" y="8" width="18" height="9" rx="2.5" stroke-width="3.6" fill="#fff8ed"/>
+<rect x="102" y="10" width="19" height="7" rx="1.5" fill="#262522" stroke-width="2"/>
+<rect x="9" y="23" width="22" height="9" rx="2" fill="#eae9e4"/>
+<circle cx="111" cy="32" r="5.3" fill="#ff6b26"/>
+<circle cx="64" cy="56" r="39" fill="#fff8ed" stroke-width="4.2"/>
+<circle cx="64" cy="56" r="32.5" fill="#20201e" stroke-width="1.5"/>
+<circle cx="64" cy="56" r="28.5" stroke-width="3.1" stroke-dasharray="1 4.4" stroke="#fff8ed"/>
+<circle cx="64" cy="56" r="21" stroke-width="2.8" stroke="#fff8ed"/>
+<circle cx="57" cy="49" r="7" fill="#fff8ed"/><circle cx="71" cy="61" r="3" fill="#fff8ed"/>
+<path stroke-width="2" stroke="#fff8ed" d="M62 71q13 1 17-13"/>
+</g>
+<!-- Laptop lid and keyboard -->
+<g stroke-width="5.2">
+<path fill="#d4d3cd" d="M86 298h211q11 0 14 10l44 150h52q6 14-17 14H126Z"/>
+<path fill="#fffdf5" d="M123 467 77 311q-4-13 9-13h201q10 0 14 9l45 152Z"/>
+<path fill="url(#mesh)" stroke="none" d="M80 307q5 9 24 15l53 132 175 3-205 7Z" opacity=".47"/>
+<path fill="#f8f6f0" d="M120 457h234v14H134q-12 0-14-14Z"/>
+<path stroke-width="2.3" d="M301 463h26m6 0h6M93 316l5 16m3 9 1 4"/>
+</g>
+<g transform="translate(208 379) skewX(13) rotate(-10)" stroke-width="9.2" stroke-linecap="butt">
+<path d="M0-23v46M-23 0h46M-16-16l32 32M16-16l-32 32"/>
+</g>
+<path d="M26 473Q324 469 626 472" stroke-width="5.4"/>
+<path stroke-width="3" d="M87 484h138m11 0h13m222-1 90 1"/>
+</g>
+</svg>

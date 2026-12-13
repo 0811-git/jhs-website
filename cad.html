@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="蒋沪昇的中望 CAD 机械制图练习。旋转阶梯轴与法兰的三维示意模型，查看端面、侧面和尺寸辅助线。">
+  <meta name="theme-color" content="#fcfbf7">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <title>机械制图练习 | 蒋沪昇 · Pxander</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="shape-grid/shape-grid.css">
+  <link rel="stylesheet" href="projects.css">
+  <script defer src="shaft.js"></script>
+  <script defer src="main.js"></script>
+  <script defer src="shape-grid/shape-grid.js"></script>
+</head>
+<body class="project-page" id="top">
+  <div id="shape-grid-root" aria-hidden="true"></div>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="dark" viewBox="0 0 24 24"><path d="M20.9 13.65A9.05 9.05 0 0 1 10.35 3.1a9 9 0 1 0 10.55 10.55Z"/></symbol>
+    <symbol id="light" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 1v2.2M12 21v2M1 12h2.2m17.6 0H23M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6m0-15.6-1.6 1.6M5.8 18.2l-1.6 1.6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
+  </svg>
+
+  <a href="#main" class="skip">跳到正文</a>
+  <header class="bar">
+    <div class="wrap bar-in">
+      <a class="brand" href="index.html#home" aria-label="Pxander 首页"><img src="mark.svg" alt="" width="36" height="36">Pxander</a>
+      <nav id="navigation" aria-label="主导航">
+        <a href="index.html#home">首页</a>
+        <a href="index.html#works" aria-current="location">作品</a>
+        <a href="index.html#about">关于我</a>
+      </nav>
+      <div class="actions">
+        <button class="icon-btn theme" aria-label="切换到深色模式" title="切换到深色模式"><svg class="i"><use href="#dark"/></svg></button>
+        <a class="capsule resume-btn" href="index.html#works"><svg class="i prev-ico" aria-hidden="true"><use href="#down"/></svg>返回作品</a>
+        <button class="icon-btn menu" aria-controls="navigation" aria-expanded="false" aria-label="打开导航"><svg class="i"><use href="#menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <article class="cad-split">
+      <div class="cad-copy">
+        <span class="cad-label"><img src="mark.svg" alt="" width="21" height="21">中望 CAD · 零件与装配图</span>
+        <h1>机械制图练习</h1>
+        <p>我用中望 CAD 绘制轴类、叉架类和箱体类零件图，也练习在装配图里表达多个零件的配合关系。</p>
+        <p>画阶梯轴时，我会先找出中心线，沿轴向确认每一段的直径和长度。换到装配图，还要看轴肩的位置，以及零件装在一起后怎样定位。</p>
+      </div>
+      <div class="cad-view">
+        <div class="cover cad-art cad-demo"><img src="mechanical.svg" alt="阶梯轴与法兰结构的轴测示意图"><img class="guides" src="guides.svg" alt=""></div>
+        <div class="cad-tools" hidden>
+          <small>拖动旋转，双击复位</small>
+          <button type="button" data-end>端面</button>
+          <button type="button" data-side>侧面</button>
+          <button type="button" data-home>复位</button>
+        </div>
+        <div class="under"><small>结构示意，非加工图纸。</small><button data-cad class="text-btn" aria-pressed="true">隐藏辅助线</button></div>
+      </div>
+    </article>
+
+    <div role="navigation" aria-label="浏览其他作品" class="case-links">
+      <a href="deepseek.html" rel="prev"><svg class="i prev-ico" aria-hidden="true"><use href="#down"/></svg><span><small>上一个作品</small>DeepSeek 余额小组件</span></a>
+      <a class="case-index" href="index.html#works" aria-label="全部作品"><img src="mark.svg" width="28" height="28" alt=""></a>
+      <a href="jexa.html" rel="next"><span><small>下一个作品</small>Jexa</span><svg class="i next-ico" aria-hidden="true"><use href="#down"/></svg></a>
+    </div>
+  </main>
+  <footer class="wrap"><span>© 2026 蒋沪昇 · Pxander</span><a href="#top">回到顶部 <svg class="i up"><use href="#down"/></svg></a></footer>
+</body>
+</html>

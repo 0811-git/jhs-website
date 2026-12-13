@@ -1,0 +1,97 @@
+/* Keep the same two baselines while proposed completions change length. */
+#hello-prefix {display:inline-grid;white-space:pre;align-items:baseline}
+#hello-prefix::before {content:"你好，我是";visibility:hidden;grid-area:1/1}
+.hello-ink {position:relative;grid-area:1/1;justify-self:start}
+.hello-ink.type::after,.suggest-caret {
+  position:absolute;content:"";height:.92em;top:50%;width:max(2px,.04em);
+  transform:translateY(-50%);border-radius:4px;background:var(--orange);
+  animation:caret 850ms step-end infinite;
+}
+.hello-ink.type::after {right:-.045em}
+#name-slot {display:inline-grid;align-items:baseline;width:3.025em;white-space:nowrap}
+#name-slot::before {content:"蒋沪昇";visibility:hidden;grid-area:1/1}
+.suggestion {display:inline-block;grid-area:1/1;position:relative;justify-self:start;line-height:1.13}
+.suggestion.latin {font-family:Arial,sans-serif;letter-spacing:-.055em;font-size:.787em;font-weight:800}
+.suggest-caret {left:-.028em;background:var(--orange);-webkit-text-fill-color:initial}
+.suggestion.ghost {color:color-mix(in srgb,var(--ink) 38%,transparent)}
+.suggestion.accept {animation:accept-text 420ms ease-out}
+.suggestion.accept::after,.suggestion.select::after {content:"";background:var(--orange);opacity:.19;position:absolute;inset:2% -.02em;border-radius:.045em;pointer-events:none}
+.suggestion.accept::after {animation:accept-sweep 480ms ease forwards}
+.suggestion.select::after {animation:mark-name .22s ease-out both}
+.name:has(.type,.ghost) .stop,.name:has(.type,.ghost) .swash {opacity:0}
+.name:has(.accept) .swash {animation:ink-stroke .48s ease-out both}
+.hi:has(.type) .wave {opacity:0}
+.hi:has(.ghost) .wave {animation:hello .82s ease-in-out}
+@keyframes ink-stroke {from {clip-path:inset(0 100% 0 0)}to {clip-path:inset(0)}}
+@keyframes mark-name {from {clip-path:inset(0 0 0 100%)}to {clip-path:inset(0)}}
+@keyframes caret {0%,70%{opacity:1}71%,100%{opacity:.08}}
+@keyframes accept-text {from{opacity:.42}to{opacity:1}}
+@keyframes accept-sweep {0%{clip-path:inset(0 100% 0 0)}48%{clip-path:inset(0)}100%{clip-path:inset(0 0 0 100%)}}
+
+/* The phone is live UI in the feedback view and a project screenshot in the other two. */
+.jexa-split {display:grid;grid-template-columns:.98fr 1.02fr;align-items:center;gap:4%;padding:0}
+.jexa-copy {padding:0}
+.jexa-copy h1 {display:flex;align-items:center;font-size:30px;font-family:Arial,"Microsoft YaHei",sans-serif;letter-spacing:-.05em;gap:10px;margin:0}
+.jexa-copy h1 img {width:39px;border-radius:11px;box-shadow:0 2px 9px #17304b1a}
+.jexa-copy h2 {display:block;font-weight:800;font-size:clamp(38px,5.1vw,68px);letter-spacing:-.056em;line-height:1.24;margin:26px 0 18px}
+.jexa-copy h2 span {color:#0873fa}
+.night .jexa-copy h2 span {color:#67b5ff}
+.jexa-copy p {font-size:clamp(16px,1.25vw,18px);line-height:1.9;max-width:22em;margin:0 0 26px;min-height:5.7em}
+.jexa-tabs {display:inline-flex;border-radius:30px;gap:2px;background:var(--tint);padding:4px;max-width:100%}
+.jexa-tabs button {border-radius:24px;padding:9px clamp(10px,1.4vw,17px);font-size:14px;line-height:1.5;font-weight:600;white-space:nowrap}
+.jexa-tabs button[aria-pressed=true] {background:var(--ink);color:var(--paper)}
+.jexa-tabs button[aria-pressed=false]:hover {color:#1477ef}
+.jexa-copy small {display:block;font-size:13px;margin-top:18px}
+.jexa-stage {position:relative;isolation:isolate;display:grid;place-items:center;overflow:hidden;border-radius:22px;padding:32px 0;background:radial-gradient(ellipse at 78% 4%,#eefaff,transparent 57%),linear-gradient(145deg,#83caff,#c4e4ff 62%,#6fa5fb)}
+.jexa-stage::before,.jexa-stage::after {content:"";position:absolute;width:165%;height:70%;inset:23% auto auto -46%;border:1.5px solid #fff9;border-radius:50%;transform:rotate(-34deg);z-index:-1;background:linear-gradient(140deg,#fff6,transparent 70%)}
+.jexa-stage::after {inset:45% auto auto -7%}
+.jexa-device {position:relative;width:min(66%,clamp(218px,31vh,272px));aspect-ratio: .48;container-type:inline-size;background:#111419;border:1px solid #60636a;border-radius:16% / 7.7%;padding:6px;box-shadow:0 0 0 1.4px #e7f2fa,0 0 0 2.6px #676b72,0 24px 24px -12px #143f7d66,0 9px 32px #18457933}
+.jexa-display {width:100%;height:100%;border-radius:14% / 6.7%;overflow:hidden;animation:app-panel .33s ease-out}
+.jexa-display>img {width:100%;height:100%;object-fit:cover;object-position:top}
+@keyframes app-panel {from{opacity:.65;transform:translateY(4px)}}
+.feedback-ui {position:relative;color:#14243a;background:linear-gradient(165deg,#f5fbff,#e9f2ff);height:100%;padding:4cqw 6cqw 7cqw;line-height:1.45;font:5cqw/1.4 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.phone-status,.fb-title,.fb-head,.fb-again,.fb-list button {display:flex;align-items:center}
+.phone-status,.fb-head {justify-content:space-between}
+.phone-status {font-size:5.3cqw;line-height:1;padding:1cqw 2.2cqw}
+.phone-status span {width:27cqw;height:7.8cqw;background:#111;border-radius:10cqw}
+.phone-status svg {width:16cqw}
+.fb-title {margin:9cqw 0 6cqw;gap:2cqw;letter-spacing:-.04em;font-weight:750;font-size:7cqw}
+.fb-title img {width:13cqw;border-radius:3.5cqw;box-shadow:0 1cqw 2cqw #1122330d}
+.fb-head b {font-size:8.4cqw;letter-spacing:-.04em}
+.fb-head>span {color:#0861d1;font-weight:700;font-size:5.7cqw;font-variant-numeric:tabular-nums}
+.fb-progress {margin:4cqw 0 7cqw;height:2.3cqw;background:#cce0fa;border-radius:9px;overflow:hidden}
+.fb-progress span {display:block;height:100%;background:#157af6;transition:width .4s ease}
+.fb-list {display:grid;gap:4cqw}
+.fb-list button {background:#fff;border-radius:6cqw;text-align:left;gap:2.6cqw;padding:4.2cqw 3.55cqw;min-height:33.5cqw;box-shadow:0 2cqw 6cqw #2a49800b}
+.fb-list button>span:first-of-type {flex:1}
+.fb-list button b {display:block;font-size:6.15cqw}
+.fb-list button b+span {display:block;font-size:5.12cqw;color:#536477;margin-top:1cqw;line-height:1.4}
+.feedback-ui svg:not(.phone-status svg) {stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.fb-subject {width:12cqw;color:#0668e8;padding:2cqw;border-radius:3.4cqw;background:#e7f3ff}
+.fb-list button:nth-child(2) .fb-subject {color:#c56429;background:#fff2e8}
+.fb-list button:nth-child(3) .fb-subject {color:#8972cc;background:#f0edff}
+.fb-check {width:8.4cqw;height:8.4cqw;display:grid;place-items:center;border-radius:50%;border:1px solid #cdd9e8;color:white}
+.fb-check svg {width:82%}
+.fb-check path {stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .33s ease}
+.fb-list [aria-pressed=true] .fb-check {background:#1278f1;border-color:#1278f1;animation:fb-pop .42s both}
+.fb-list [aria-pressed=true] path {stroke-dashoffset:0}
+@keyframes fb-pop {0%{transform:scale(.72)}52%{transform:scale(1.2)}100%{transform:scale(1)}}
+.fb-again {gap:2cqw;justify-content:center;font-size:5.8cqw;color:#065cc8;font-weight:600;margin:6.5cqw auto 0;padding:2cqw}
+.fb-again svg {width:6cqw}
+.fb-home {position:absolute;width:33%;height:1.55cqw;background:#101010;border-radius:30px;bottom:3cqw;left:33.5%}
+@media(max-width:760px){
+  .jexa-tabs button {padding:8px 9px;font-size:13px}
+  .jexa-copy p {font-size:14px;margin-bottom:16px;min-height:0}
+  .jexa-copy h2 {margin:18px 0 12px}
+  .jexa-copy small {font-size:12px}
+  .jexa-split {grid-template-columns:1fr;gap:17px}
+  .jexa-stage {padding:22px 0;border-radius:18px}
+  .jexa-copy h1 {font-size:23px}
+  .jexa-copy h1 img {width:32px}
+  .jexa-copy h2 {font-size:clamp(22px,6.6vw,36px);line-height:1.35;margin:14px 0 10px}
+  .jexa-copy h2 br {display:none}
+  .jexa-copy p {line-height:1.7;max-width:none}
+  .jexa-copy small {margin-top:10px}
+  .jexa-device {width:min(72%,232px)}
+}
+@media print {#hello-prefix::before,#name-slot::before {visibility:visible} .hello-ink,.suggestion {display:none}}

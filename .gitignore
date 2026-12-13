@@ -1,4 +1,7 @@
 node_modules/
 dist/
+.check/
+.env
+.env.*
 *.log
 .DS_Store

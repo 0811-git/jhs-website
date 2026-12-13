@@ -1,0 +1,111 @@
+/* Paper backdrop, application surface and floating translucent panels. */
+.widget-art {
+  --surface:#fcfcfd; --text:#211f29; --secondary:#706b7b;
+  --glass:rgba(255,255,255,.81); --rim:rgba(255,255,255,.94);
+  --iris:#9151ed; --rule-ds:#28213c14;
+  color:var(--text); display:grid; place-items:center;
+  background:radial-gradient(ellipse at 50% 58%,#dedde3,#f2f2f3 71%,#fafafa);
+  box-shadow:inset 0 0 0 1px #4b475710;
+}
+.ds-window {
+  width:84%;aspect-ratio:1.6;position:relative;isolation:isolate;
+  background:var(--surface);border-radius:1.55cqw;overflow:hidden;
+  font:500 1.42cqw/1.35 "Segoe UI","Microsoft YaHei",sans-serif;
+  box-shadow:0 2.6cqw 6cqw #15132133,0 .35cqw 1.4cqw #2221350d,0 0 0 .1cqw #23202b22;
+  transition:transform .42s,background .25s;
+}
+.ds-window::before {
+  content:"";position:absolute;inset:0;z-index:-1;opacity:.13;
+  background:radial-gradient(var(--iris) .08cqw,transparent .11cqw) top right / 1.42cqw 1.42cqw;
+  mask-image:radial-gradient(ellipse 43% 63% at 95% 0%,#000,transparent);
+}
+.project:is(:hover,:focus-visible) .ds-window {transform:translateY(-.5cqw) scale(1.035)}
+.ds-bar,.ds-summary,.ds-head,.ds-days,.ds-row,.ds-rate,.ds-refresh {display:flex;align-items:center}
+.ds-bar {height:14%;padding-inline:3.5%;gap:.66cqw;color:var(--secondary);font-size:1.26cqw}
+.ds-mark {width:2.05cqw;color:var(--iris)}
+.ds-bar b {color:var(--text);font-size:1.5cqw;letter-spacing:-.035em}
+.ds-divider {opacity:.45;margin-inline:.35cqw}
+.ds-refresh {margin-left:auto;gap:.45cqw;font-size:1.19cqw}
+.ds-refresh i,.ds-row::before {content:"";display:inline-block;border-radius:50%;width:.67cqw;height:.67cqw;background:#36ae84}
+.ds-sample {color:white;background:linear-gradient(120deg,#9e60ef,#8c46d9);padding:.38cqw .96cqw;border-radius:.64cqw;margin-left:.6cqw;font-weight:600}
+.ds-summary {height:25%;padding:0 4.65% 1.4%;color:var(--secondary);gap:4.2cqw}
+.ds-total {margin-right:auto;font-size:1.45cqw}
+.ds-total strong,.ds-cost b {display:block;color:var(--text);line-height:1.15}
+.ds-total strong {margin-top:.25cqw;font-size:4.65cqw;font-weight:650;letter-spacing:-.056em}
+.ds-cost b {font-size:2.25cqw;margin-top:.62cqw;letter-spacing:-.045em}
+.ds-stage {position:absolute;inset:39% 3% 0;overflow:hidden;background:#f4f0f7;box-shadow:inset 0 0 0 .11cqw var(--rule-ds);border-radius:.85cqw .85cqw 0 0}
+.ds-ribbons {position:absolute;width:100%;height:100%;inset:0}
+.ds-pane {
+  position:absolute;display:block;background:var(--glass);
+  border-radius:1.28cqw;box-shadow:inset 0 0 0 .1cqw var(--rim),0 1.55cqw 3.25cqw #27153e29,0 .25cqw .85cqw #301c5009;
+  backdrop-filter:blur(.85cqw);padding:1.8cqw 2.2cqw;transition:transform .4s,background .25s;
+}
+.ds-trend {left:5.5%;top:9%;width:53.2%;height:71%;padding-right:4.6cqw}
+.ds-head {font-weight:650;justify-content:space-between;letter-spacing:-.01em;font-size:1.58cqw}
+.ds-head small,.ds-days,.ds-row {color:var(--secondary);font-size:1.3cqw;font-weight:500}
+.ds-graph {width:97%;height:62%;margin:1.4cqw auto .36cqw;overflow:visible;color:var(--iris)}
+.ds-days {justify-content:space-between;font-size:1.18cqw}
+.ds-rate {display:flex;top:11%;right:5.4%;width:31.7%;height:24.5%;gap:1.05cqw;padding:0 1.85cqw;font-size:1.38cqw}
+.ds-rate i {width:3.25cqw;aspect-ratio:1;border-radius:50%;background:conic-gradient(var(--iris) 86.2%,#aa82ec35 0);mask-image:radial-gradient(circle,transparent 46%,black 49%)}
+.ds-rate b {margin-left:auto;font-size:1.85cqw;letter-spacing:-.04em}
+.ds-tokens {right:13.6%;top:41%;width:32%;height:52%;padding:1.64cqw 1.8cqw}
+.ds-tokens .ds-head {font-size:1.42cqw}
+.ds-meter {display:block;height:.58cqw;margin:1.2cqw 0 .76cqw;border-radius:1cqw;background:linear-gradient(to right,#9262ec 0 76%,#ffac7a 76% 100%)}
+.ds-row {gap:.6cqw;height:3cqw}
+.ds-row b {color:var(--text);margin-left:auto;font-weight:600}
+.ds-row::before {background:#9262ec}
+.ds-row:last-child::before {background:#ffac7a}
+.project:hover .ds-tokens {transform:translate(-.45cqw,-.4cqw)}
+.project:hover .ds-rate {transform:translateY(-.55cqw)}
+.widget-art.ds-night {
+  --surface:#24232d;--text:#f8f7ff;--secondary:#c9c4d8;--iris:#c698ff;
+  --glass:#242135dd;--rim:#ffffff2e;--rule-ds:#fff2;
+  background:radial-gradient(ellipse at center,#484456,#24242b);
+}
+.ds-night .ds-stage {background:#292336}
+.ds-night .ds-ribbons {opacity:.55;filter:saturate(1.22) brightness(.72)}
+.ds-night .ds-graph g {fill:#31283b}
+/* The card needs larger type than the full-page illustration. */
+.project .ds-window {width:88%}
+.project .ds-bar {font-size:1.7cqw}
+.project .ds-mark {width:3cqw}
+.project .ds-bar b {font-size:2.42cqw}
+.project .ds-refresh,.project .ds-divider,.project .ds-divider+span {display:none}
+.project .ds-sample {margin-left:auto;font-size:1.65cqw}
+.project .ds-total,.project .ds-cost {font-size:1.98cqw}
+.project .ds-total strong {font-size:5.35cqw}
+.project .ds-cost b {font-size:2.65cqw}
+.project .ds-head,.project .ds-rate {font-size:1.84cqw}
+.project .ds-tokens .ds-head,.project .ds-row {font-size:1.66cqw}
+.project .ds-head small,.project .ds-days {font-size:1.5cqw}
+.project .ds-rate b {font-size:2cqw}
+.project .ds-row {height:3.48cqw}
+
+/* Reflow the white window on phones so all three panels stay readable. */
+@media (max-width:760px) {
+  .widget-demo {aspect-ratio:.90}
+  .widget-demo .ds-window {width:90%;aspect-ratio:.94;border-radius:2.4cqw;font-size:3.1cqw}
+  .widget-demo .ds-bar {height:13%;font-size:2.55cqw;gap:1.3cqw;padding-inline:5%}
+  .widget-demo .ds-mark {width:4.4cqw}
+  .widget-demo .ds-bar b {font-size:3.6cqw}
+  .widget-demo .ds-refresh {display:none}
+  .widget-demo .ds-sample {margin-left:auto;padding:.7cqw 1.7cqw;border-radius:1cqw}
+  .widget-demo .ds-summary {height:19%;gap:3.9cqw}
+  .widget-demo .ds-total {font-size:3cqw}
+  .widget-demo .ds-total strong {font-size:7.25cqw}
+  .widget-demo .ds-cost b {font-size:4.1cqw}
+  .widget-demo .ds-stage {inset:32% 3.5% 0;border-radius:1.5cqw 1.5cqw 0 0}
+  .widget-demo .ds-pane {border-radius:2cqw;padding:3cqw 3.6cqw;box-shadow:0 1.5cqw 4cqw #2c184724,inset 0 0 0 .18cqw var(--rim)}
+  .widget-demo .ds-trend {left:5%;top:6%;width:90%;height:51%}
+  .widget-demo .ds-head {font-size:3.25cqw}
+  .widget-demo .ds-head small,.widget-demo .ds-days {font-size:2.55cqw}
+  .widget-demo .ds-graph {height:61%;margin:1.5cqw auto .6cqw}
+  .widget-demo .ds-tokens {right:9%;top:61%;width:50%;height:35%;padding:2.2cqw 2.6cqw}
+  .widget-demo .ds-rate {flex-direction:column;justify-content:center;left:9%;top:61%;width:28%;height:35%;gap:.45cqw;padding:0;font-size:2.8cqw}
+  .widget-demo .ds-rate b {margin:0;font-size:3.9cqw}
+  .widget-demo .ds-rate i {width:6cqw}
+  .widget-demo .ds-tokens .ds-head {font-size:3cqw}
+  .widget-demo .ds-meter {height:1cqw;margin:1.1cqw 0}
+  .widget-demo .ds-row {height:5.3cqw;font-size:2.95cqw;gap:1.3cqw}
+  .widget-demo .ds-row::before {width:1.2cqw;height:1.2cqw}
+}

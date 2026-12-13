@@ -1,0 +1,14 @@
+{
+  "name": "pxander-shape-grid",
+  "private": true,
+  "scripts": {
+    "build": "esbuild entry.jsx --bundle --jsx=automatic --minify --legal-comments=eof --target=es2020 --outfile=shape-grid.js"
+  },
+  "dependencies": {
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1"
+  }
+}
